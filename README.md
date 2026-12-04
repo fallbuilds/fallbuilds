@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ANIMATED HEADER -->
@@ -19,6 +18,13 @@
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
+<a href="https://giblang.web.id">
+  <img src="https://img.shields.io/badge/Giblang%20AI-giblang.web.id-00FF41?style=for-the-badge&labelColor=0D1117" alt="Giblang AI" />
+</a>
+<a href="https://giblang.web.id/docs">
+  <img src="https://img.shields.io/badge/API%20Docs-OpenAI%20Compatible-2563EB?style=for-the-badge&labelColor=0D1117" alt="Giblang AI API Docs" />
+</a>
+
 </div>
 
 <!-- TERMINAL INTRO -->
@@ -27,18 +33,32 @@
 ```bash
 ┌──────────────────────────────────────────────────────────┐
 │                                                          │
-│  👤 Nama     : Naufal                                    │
+│  👤 Nama     : Naufal Ramadhan Wicaksana                 │
 │  💼 Role     : Full-Stack & Mobile Developer             │
 │  📍 Lokasi   : Indonesia 🇮🇩                              │
 │  🎯 Fokus    : Membangun aplikasi yang berdampak         │
+│  🤖 Creator  : Giblang AI (https://giblang.web.id)       │
 │  ⚡ Motto    : "Code. Build. Deploy. Repeat."            │
 │                                                          │
-│  🔭 Sedang mengerjakan project open-source               │
+│  🔭 Sedang mengembangkan Giblang AI & proyek open-source │
 │  🌱 Selalu belajar hal baru setiap hari                  │
-│  💬 Tanya apa aja soal web & mobile development          │
+│  💬 Tanya apa aja soal web, AI agent & mobile dev        │
 │                                                          │
 └──────────────────────────────────────────────────────────┘
 ```
+
+---
+
+<!-- FEATURED PROJECT -->
+## `> ls ~/featured-projects/`
+
+### 🤖 [Giblang AI — giblang.web.id](https://giblang.web.id)
+> **Generative Intelligence for Building, Learning, Automation, Navigation & Guidance**
+
+Platform asisten AI & autonomous agent Indonesia untuk coding, otomasi terminal/browser, pembelajaran, serta API OpenAI-compatible untuk Cursor, Cline, Python, dan Node.js.
+
+- 🌐 **Website Utama**: [https://giblang.web.id](https://giblang.web.id)
+- 📚 **Dokumentasi API**: [https://giblang.web.id/docs](https://giblang.web.id/docs)
 
 ---
 
